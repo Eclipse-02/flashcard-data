@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "term": "React Native",
+    "definition": "Framework untuk membangun aplikasi mobile menggunakan React."
+  },
+  {
+    "id": 2,
+    "term": "Expo",
+    "definition": "Toolchain untuk pengembangan React Native."
+  },
+  {
+    "id": 3,
+    "term": "AsyncStorage",
+    "definition": "Penyimpanan lokal key-value."
+  }
+]
